@@ -1,0 +1,14 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+*.tsbuildinfo
+
+# planilhas grandes geradas pelo script de exemplo; os .xlsx pequenos ficam no repositório
+planilhas/*.csv
+
+# segredos: só o .env.example vai para o GitHub
+.env
+.env.*
+!.env.example
